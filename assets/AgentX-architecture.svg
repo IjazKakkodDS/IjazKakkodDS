@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 910" width="1040" height="910" role="img" aria-labelledby="t d">
+<title id="t">AgentX | Model validation architecture</title>
+<desc id="d">CLI, Streamlit and FastAPI share one sequential validation pipeline. Agents check data, performance, feature attribution and drift, compare normalised SHAP vectors using FAISS, prepare advisory findings and write a report. Local MLflow tracks experiments. Humans decide on approval.</desc>
+<defs>
+<linearGradient id="night" x2="1" y2=".45"><stop stop-color="#0b1426"/><stop offset="1" stop-color="#161735"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#726bfa"/><stop offset=".52" stop-color="#c2a5ff"/><stop offset="1" stop-color="#50f0df"/></linearGradient>
+<linearGradient id="end"><stop stop-color="#143345"/><stop offset="1" stop-color="#20244a"/></linearGradient></defs>
+<rect width="1040" height="910" rx="24" fill="url(#night)"/>
+<text x="38" y="66" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="46" text-anchor="start">AgentX</text>
+<text x="227" y="64" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="29" text-anchor="start">Model validation architecture</text>
+<path d="M702 23C752 108 778 -35 851 44S949 109 1002 20" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 26C752 104 778 -29 851 46S949 104 1002 23" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 29C752 100 778 -23 851 48S949 99 1002 26" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 32C752 96 778 -17 851 50S949 94 1002 29" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 35C752 92 778 -11 851 52S949 89 1002 32" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 38C752 88 778 -5 851 54S949 84 1002 35" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 41C752 84 778 1 851 56S949 79 1002 38" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 44C752 80 778 7 851 58S949 74 1002 41" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 47C752 76 778 13 851 60S949 69 1002 44" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 50C752 72 778 19 851 62S949 64 1002 47" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 53C752 68 778 25 851 64S949 59 1002 50" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 56C752 64 778 31 851 66S949 54 1002 53" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 59C752 60 778 37 851 68S949 49 1002 56" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 62C752 56 778 43 851 70S949 44 1002 59" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 65C752 52 778 49 851 72S949 39 1002 62" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 68C752 48 778 55 851 74S949 34 1002 65" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 71C752 44 778 61 851 76S949 29 1002 68" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 74C752 40 778 67 851 78S949 24 1002 71" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 77C752 36 778 73 851 80S949 19 1002 74" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 80C752 32 778 79 851 82S949 14 1002 77" fill="none" stroke="url(#wave)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35" y="111" width="970" height="68" rx="13" fill="#17253e" stroke="#334661" stroke-width="1.5"/>
+<text x="58" y="153" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="start">Model + dataset</text>
+<path d="M254 145H302m-8 -6l8 6 -8 6" fill="none" stroke="#69efda" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="324" y="153" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="22" text-anchor="start">CLI  /  Streamlit  /  FastAPI</text>
+<path d="M609 145H661m-8 -6l8 6 -8 6" fill="none" stroke="#69efda" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="685" y="153" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="start">Shared validation pipeline</text>
+<text x="38" y="222" fill="#69efda" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="17" text-anchor="start">SEQUENTIAL VALIDATION</text>
+<text x="575" y="222" fill="#69efda" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="17" text-anchor="start">EVIDENCE AND SERVICES</text>
+<path d="M65 300v30m-5 -6l5 6 5 -6" fill="none" stroke="#758eb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="43" y="253" width="44" height="44" rx="13" fill="#192344" stroke="#69efda" stroke-width="1.5"/>
+<text x="65" y="282" fill="#69efda" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="21" text-anchor="middle">1</text>
+<text x="109" y="272" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="start">Data validation</text>
+<text x="109" y="299" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="20" text-anchor="start">Missing values, duplicates and class balance</text>
+<path d="M65 380v30m-5 -6l5 6 5 -6" fill="none" stroke="#758eb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="43" y="333" width="44" height="44" rx="13" fill="#192344" stroke="#69efda" stroke-width="1.5"/>
+<text x="65" y="362" fill="#69efda" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="21" text-anchor="middle">2</text>
+<text x="109" y="352" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="start">Performance</text>
+<text x="109" y="379" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="20" text-anchor="start">ROC-AUC, precision, recall and F1</text>
+<path d="M65 460v30m-5 -6l5 6 5 -6" fill="none" stroke="#758eb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="43" y="413" width="44" height="44" rx="13" fill="#192344" stroke="#bea8ff" stroke-width="1.5"/>
+<text x="65" y="442" fill="#bea8ff" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="21" text-anchor="middle">3</text>
+<text x="109" y="432" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="start">Explainability</text>
+<text x="109" y="459" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="20" text-anchor="start">Normalised SHAP attribution vector</text>
+<path d="M65 540v30m-5 -6l5 6 5 -6" fill="none" stroke="#758eb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="43" y="493" width="44" height="44" rx="13" fill="#192344" stroke="#69efda" stroke-width="1.5"/>
+<text x="65" y="522" fill="#69efda" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="21" text-anchor="middle">4</text>
+<text x="109" y="512" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="start">Drift monitoring</text>
+<text x="109" y="539" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="20" text-anchor="start">KS tests on numeric features</text>
+<path d="M65 620v30m-5 -6l5 6 5 -6" fill="none" stroke="#758eb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="43" y="573" width="44" height="44" rx="13" fill="#192344" stroke="#bea8ff" stroke-width="1.5"/>
+<text x="65" y="602" fill="#bea8ff" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="21" text-anchor="middle">5</text>
+<text x="109" y="592" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="start">Feedback memory</text>
+<text x="109" y="619" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="20" text-anchor="start">Retrieve models with similar attributions</text>
+<path d="M65 700v30m-5 -6l5 6 5 -6" fill="none" stroke="#758eb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="43" y="653" width="44" height="44" rx="13" fill="#192344" stroke="#ffd191" stroke-width="1.5"/>
+<text x="65" y="682" fill="#ffd191" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="21" text-anchor="middle">6</text>
+<text x="109" y="672" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="start">Compliance review</text>
+<text x="109" y="699" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="20" text-anchor="start">Prepare advice from run evidence</text>
+<rect x="43" y="733" width="44" height="44" rx="13" fill="#192344" stroke="#69efda" stroke-width="1.5"/>
+<text x="65" y="762" fill="#69efda" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="21" text-anchor="middle">7</text>
+<text x="109" y="752" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="start">Report writer</text>
+<text x="109" y="779" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="20" text-anchor="start">Combine findings into a report</text>
+<rect x="574" y="247" width="431" height="131" rx="14" fill="#12293b" stroke="#255462" stroke-width="1.5"/>
+<text x="598" y="280" fill="#69efda" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="17" text-anchor="start">MLFLOW  /  LOCAL TRACKING</text>
+<text x="598" y="316" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="start">5 metrics  ·  8 parameters</text>
+<text x="598" y="350" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="21" text-anchor="start">Up to 8 artefacts per run</text>
+<path d="M502 350H574m-8 -6l8 6 -8 6" fill="none" stroke="#69efda" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="574" y="401" width="431" height="218" rx="14" fill="#231f45" stroke="#514579" stroke-width="1.5"/>
+<text x="598" y="438" fill="#bea8ff" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="17" text-anchor="start">FAISS  /  MODEL MEMORY</text>
+<path d="M601 468v10a28 7 0 0 0 56 0v-10" fill="none" stroke="#bea8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 480v10a28 7 0 0 0 56 0v-10" fill="none" stroke="#bea8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 492v10a28 7 0 0 0 56 0v-10" fill="none" stroke="#bea8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="629" cy="468" rx="28" ry="7" stroke="#bea8ff" stroke-width="2" fill="#302b58"/>
+<text x="680" y="479" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="start">SHAP fingerprints</text>
+<text x="680" y="507" fill="#bccbe1" font-family="Arial, sans-serif" font-weight="400" font-size="20" text-anchor="start">Indexed across runs</text>
+<path d="M598 530H981" fill="none" stroke="#504677" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="598" y="564" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="400" font-size="21" text-anchor="start">Cosine similarity finds past models</text>
+<text x="598" y="593" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="400" font-size="21" text-anchor="start">with similar feature importance.</text>
+<path d="M473 433H574m-8 -6l8 6 -8 6" fill="none" stroke="#bea8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M574 592H472m8 -6l-8 6 8 6" fill="none" stroke="#bea8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="574" y="643" width="431" height="93" rx="14" fill="#302738" stroke="#695044" stroke-width="1.5"/>
+<text x="598" y="675" fill="#ffd191" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="17" text-anchor="start">ADVISORY ONLY</text>
+<text x="598" y="710" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="start">Groq LLM or local fallback</text>
+<path d="M470 674H574m-8 -6l8 6 -8 6" fill="none" stroke="#ffd191" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M65 781v35m-6 -8l6 8 6 -8" fill="none" stroke="#69efda" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35" y="819" width="970" height="65" rx="13" fill="url(#end)" stroke="none" stroke-width="1.5"/>
+<text x="58" y="859" fill="#69efda" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="start">Audit pack</text>
+<text x="202" y="859" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="400" font-size="21" text-anchor="start">Markdown  /  HTML  /  PDF</text>
+<path d="M490 851H569m-8 -6l8 6 -8 6" fill="none" stroke="#69efda" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="601" y="859" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="start">Human review and approval decision</text>
+</svg>
