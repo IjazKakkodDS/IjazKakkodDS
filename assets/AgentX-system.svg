@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1050" viewBox="0 0 1200 1050" role="img" aria-labelledby="title desc">
+<title id="title">AgentX | Model validation and independent review</title>
+<desc id="desc">An analyst runs data validation, performance evaluation, feature attribution, drift detection, historical comparison, compliance review and reporting. FAISS stores model fingerprints. Groq or a local fallback drafts a checklist. The governance record remains pending until independent review.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d3b9f2"/></marker></defs>
+<rect x="0" y="0" width="1200" height="1050" fill="#1e1e2e" stroke="none" stroke-width="1.6"/>
+<g transform="translate(85,45) scale(.55) translate(-472.5,-57)"><g xmlns="http://www.w3.org/2000/svg" class="shape"><path d="M 540 102 H 405 V 101 C 405 86 420 72 443 65 C 430 60 423 51 423 41 C 423 25 445 12 472 12 C 499 12 522 25 522 41 C 522 51 514 59 501 65 C 524 72 539 85 539 101 V 102 H 540 Z" stroke="#CBA6f7" fill="#6C7086" class=" stroke-B1 fill-B3" style="stroke-width:2;"/></g></g>
+<text x="85" y="97" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">ANALYST</text>
+<path d="M127 45H341" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="234" y="33" font-family="Arial,sans-serif" font-size="20" fill="#f5f3ff" text-anchor="middle">Model + data</text>
+<path d="M342 45L372 13H760L790 45L760 77H372Z" fill="#313244" stroke="#bda7de" stroke-width="2"/>
+<text x="566" y="53" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">CLI   /   Streamlit   /   FastAPI</text>
+<rect x="26" y="123" width="1148" height="788" fill="#414258" stroke="#aea2c5" stroke-width="1.6"/>
+<text x="54" y="163" font-family="DejaVu Sans Mono,monospace" font-size="26" fill="#ffffff" text-anchor="start">AGENTX</text>
+<text x="947" y="163" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">LOCAL VALIDATION SYSTEM</text>
+<path d="M566 77V144H410V240" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="52" y="187" width="421" height="498" fill="#323348" stroke="#797894" stroke-width="1.6"/>
+<text x="217.5" y="220" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">VALIDATION ENGINE</text>
+<rect x="630" y="187" width="518" height="498" fill="#323348" stroke="#797894" stroke-width="1.6"/>
+<text x="889.0" y="220" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">MODEL MEMORY + ADVISORY</text>
+<rect x="81" y="241" width="363" height="58" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="111" y="277" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">01</text>
+<text x="142" y="278" font-family="Arial,sans-serif" font-size="23" fill="#f5f3ff" text-anchor="start">Data validation</text>
+<path d="M262 299v50" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="81" y="350" width="363" height="58" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="111" y="386" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">02</text>
+<text x="142" y="387" font-family="Arial,sans-serif" font-size="23" fill="#f5f3ff" text-anchor="start">Performance evaluation</text>
+<path d="M262 408v50" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="81" y="459" width="363" height="58" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="111" y="495" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">03</text>
+<text x="142" y="496" font-family="Arial,sans-serif" font-size="23" fill="#f5f3ff" text-anchor="start">Feature attribution</text>
+<path d="M262 517v50" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="81" y="568" width="363" height="58" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="111" y="604" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">04</text>
+<text x="142" y="605" font-family="Arial,sans-serif" font-size="23" fill="#f5f3ff" text-anchor="start">Drift detection</text>
+<path d="M444 488H539V289H735" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="551" y="265" font-family="Arial,sans-serif" font-size="20" fill="#f5f3ff" text-anchor="middle">SHAP vector</text>
+<path d="M736 255a147.5 14 0 1 1 295 0v66a147.5 14 0 0 1 -295 0Z M736 255a147.5 14 0 0 0 295 0" stroke="#bda7de" stroke-width="1.7" fill="#29293e"/>
+<text x="883.5" y="302.0" font-family="Arial,sans-serif" font-size="22" fill="#f5f3ff" text-anchor="middle">FAISS fingerprint index</text>
+<path d="M884 335V387" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="990" y="367" font-family="Arial,sans-serif" font-size="19" fill="#f5f3ff" text-anchor="middle">Similar models</text>
+<rect x="687" y="388" width="394" height="58" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="717" y="424" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">05</text>
+<text x="748" y="425" font-family="Arial,sans-serif" font-size="23" fill="#f5f3ff" text-anchor="start">Historical comparison</text>
+<path d="M444 597H597V417H686" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="522" y="586" font-family="Arial,sans-serif" font-size="19" fill="#f5f3ff" text-anchor="middle">Drift flags</text>
+<path d="M884 446V480" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="687" y="481" width="394" height="58" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="717" y="517" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">06</text>
+<text x="748" y="518" font-family="Arial,sans-serif" font-size="23" fill="#f5f3ff" text-anchor="start">Compliance review</text>
+<rect x="952" y="16" width="221" height="61" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="1062" y="54" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">Groq API</text>
+<path d="M1081 510H1115V78" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="1010" y="469" font-family="Arial,sans-serif" font-size="18" fill="#f5f3ff" text-anchor="middle">Run evidence</text>
+<path d="M1153 77V614H1098" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="906" y="585" width="191" height="58" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="1001" y="621" font-family="Arial,sans-serif" font-size="21" fill="#f5f3ff" text-anchor="middle">Advisory checklist</text>
+<rect x="653" y="585" width="196" height="58" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="751" y="621" font-family="Arial,sans-serif" font-size="21" fill="#f5f3ff" text-anchor="middle">Local fallback</text>
+<path d="M751 539V584" fill="none" stroke="#d3b9f2" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="877" y="567" font-family="Arial,sans-serif" font-size="18" fill="#f5f3ff" text-anchor="middle">API unavailable</text>
+<path d="M849 614H905" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1001 643V702H939V761" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="52" y="721" width="1096" height="181" fill="#323348" stroke="#797894" stroke-width="1.6"/>
+<text x="333" y="753" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">EVIDENCE + GOVERNANCE</text>
+<path d="M262 685V702H140V782" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M262 702H536V779" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M77 794a106.5 14 0 1 1 213 0v64a106.5 14 0 0 1 -213 0Z M77 794a106.5 14 0 0 0 213 0" stroke="#bda7de" stroke-width="1.7" fill="#29293e"/>
+<text x="183.5" y="840.0" font-family="Arial,sans-serif" font-size="22" fill="#f5f3ff" text-anchor="middle">MLflow tracking</text>
+<rect x="342" y="780" width="295" height="92" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="489" y="815" font-family="Arial,sans-serif" font-size="23" fill="#f5f3ff" text-anchor="middle">Governance record</text>
+<text x="489" y="849" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">pending_review</text>
+<rect x="691" y="762" width="418" height="58" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="721" y="798" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">07</text>
+<text x="752" y="799" font-family="Arial,sans-serif" font-size="23" fill="#f5f3ff" text-anchor="start">Report writer</text>
+<path d="M900 820V841" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path transform="translate(10,-10)" d="M730 852H1040L1056 868V888H730Z M1040 852V868H1056" fill="#29293e" stroke="#bda7de" stroke-width="1.5"/>
+<path transform="translate(5,-5)" d="M730 852H1040L1056 868V888H730Z M1040 852V868H1056" fill="#29293e" stroke="#bda7de" stroke-width="1.5"/>
+<path transform="translate(0,-0)" d="M730 852H1040L1056 868V888H730Z M1040 852V868H1056" fill="#29293e" stroke="#bda7de" stroke-width="1.5"/>
+<text x="893" y="878" font-family="Arial,sans-serif" font-size="21" fill="#f5f3ff" text-anchor="middle">Audit pack</text>
+<path d="M489 872V968H642" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M893 888V968H732" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<g transform="translate(687,968) scale(.55) translate(-472.5,-57)"><g xmlns="http://www.w3.org/2000/svg" class="shape"><path d="M 540 102 H 405 V 101 C 405 86 420 72 443 65 C 430 60 423 51 423 41 C 423 25 445 12 472 12 C 499 12 522 25 522 41 C 522 51 514 59 501 65 C 524 72 539 85 539 101 V 102 H 540 Z" stroke="#CBA6f7" fill="#6C7086" class=" stroke-B1 fill-B3" style="stroke-width:2;"/></g></g>
+<text x="687" y="1025" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">INDEPENDENT REVIEWER</text>
+<text x="355" y="975" font-family="Arial,sans-serif" font-size="21" fill="#f5f3ff" text-anchor="middle">Run ID and risk flags</text>
+<text x="1025" y="975" font-family="Arial,sans-serif" font-size="21" fill="#f5f3ff" text-anchor="middle">Validation evidence</text>
+</svg>
