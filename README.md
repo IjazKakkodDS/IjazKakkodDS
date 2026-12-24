@@ -92,7 +92,7 @@ The benchmark used FastAPI TestClient on Windows 11 with Python 3.13.1. The vali
 
 **Distributed Systems · Machine Learning · High-Volume Processing**
 
-[Repository](https://github.com/IjazKakkodDS/transaction-fraud-intelligence-console) · [Interactive Demo](https://transaction-fraud-intelligence-cons.vercel.app) · [Architecture](https://github.com/IjazKakkodDS/transaction-fraud-intelligence-console/blob/master/docs/architecture/01_system_at_a_glance.svg) · [Benchmarks](https://github.com/IjazKakkodDS/transaction-fraud-intelligence-console/blob/master/docs/RISK_SCAN_BENCHMARKS.md)
+[Repository](https://github.com/IjazKakkodDS/transaction-fraud-intelligence-console) · [Interactive Demo](https://transaction-fraud-intelligence-cons.vercel.app) · [Architecture](assets/Fraud-console.svg) · [Benchmarks](https://github.com/IjazKakkodDS/transaction-fraud-intelligence-console/blob/master/docs/RISK_SCAN_BENCHMARKS.md)
 
 #### Problem
 
@@ -115,6 +115,19 @@ Composite database indexes and server-side cursor streaming support the retrieva
 | Page 1,000 retrieval latency | **379 ms** |
 | Streaming export | **1.64 GiB** |
 | API restarts during export | **0** |
+
+<details>
+<summary><strong>View Fraud Intelligence system architecture</strong></summary>
+
+<p align="center">
+  <a href="assets/Fraud-console.svg">
+    <img src="assets/Fraud-console.svg" width="640" alt="Portfolio scans and transaction events feed a prioritised investigation queue. Analysts review case evidence, record verdicts and track follow-up workflows.">
+  </a>
+</p>
+
+[Open the full-size diagram](https://raw.githubusercontent.com/IjazKakkodDS/IjazKakkodDS/main/assets/Fraud-console.svg)
+
+</details>
 
 <details>
 <summary><strong>Architecture, scaling and engineering decisions</strong></summary>
