@@ -121,7 +121,7 @@ Composite database indexes and server-side cursor streaming support the retrieva
 
 <p align="center">
   <a href="assets/Fraud-console.svg">
-    <img src="assets/Fraud-console.svg" width="640" alt="Portfolio scans and transaction events feed a prioritised investigation queue. Analysts review case evidence, record verdicts and track follow-up workflows.">
+    <img src="assets/Fraud-console.svg" width="640" alt="Fraud Intelligence architecture showing asynchronous portfolio scoring, event-driven risk assessment, analyst investigation and workflow governance.">
   </a>
 </p>
 
@@ -170,63 +170,90 @@ Measurements were obtained through controlled synthetic portfolio benchmarks.
 
 ### 03. AutoML Intelligence Platform
 
-**Machine Learning Infrastructure · Generative AI · Workflow Automation**
+**Machine learning infrastructure · Generative AI · Workflow orchestration**
 
-[Repository](https://github.com/IjazKakkodDS/ai-automl-app) · [Architecture](https://github.com/IjazKakkodDS/ai-automl-app/blob/main/docs/assets/diagrams/02_system_architecture.svg) · [Application Walkthrough](https://github.com/IjazKakkodDS/ai-automl-app/blob/main/docs/evidence/visual_evidence_inventory.md)
+[Repository](https://github.com/IjazKakkodDS/ai-automl-app) · [Application walkthrough](https://github.com/IjazKakkodDS/ai-automl-app/blob/main/docs/evidence/visual_evidence_inventory.md) · [Benchmark report](https://github.com/IjazKakkodDS/ai-automl-app/blob/main/docs/evidence/benchmark_report.md)
 
-#### Problem
+Machine learning experiments often span notebooks, preprocessing scripts, training routines and reporting tools. When a transformation changes or a model underperforms, tracing the result back to an earlier processing stage can require reconstructing the experiment.
 
-Machine learning experimentation frequently spans disconnected notebooks, preprocessing scripts, training pipelines and reporting applications. This complicates reproducibility, comparative evaluation and performance analysis.
+I built a modular machine learning platform that gives analysts control over each stage of an experiment, from raw CSV ingestion to model evaluation, forecasting and report generation. Eight specialist modules operate behind a FastAPI backend and a Next.js interface.
 
-#### Implementation
+**Controlling execution.** Analysts can inspect intermediate datasets, select candidate models, choose evaluation metrics and rerun individual stages. An optional orchestrator coordinates a predefined sequence of operations for repeatable workflows.
 
-I developed a modular analytical platform that exposes eight workflow modules through 16 FastAPI routes and a Next.js interface.
+**Separating machine learning from language model inference.** A local retrieval layer uses sentence embeddings and FAISS to identify relevant document passages. Ollama generates contextual summaries from the retrieved material. Data preparation, model training, evaluation and forecasting remain available when the language model service is offline.
 
-Individual stages support independent execution and inspection. The generative AI layer combines sentence embeddings, FAISS retrieval and local language model inference through Ollama.
+**Identifying performance bottlenecks.** Stage-level profiling on the Telco Customer Churn dataset showed that exploratory analysis took substantially longer than preprocessing or logistic regression training. Generating and serialising visualisations accounted for the largest measured processing cost, identifying where optimisation would have the greatest initial value.
 
-Stage-level benchmarking identified visualisation generation as the dominant computational bottleneck in the Telco Churn workflow.
+#### Engineering evidence
 
-| Workflow Modules | API Routes | Frontend Pages | Tests Passed |
+| Workflow modules | API routes | Frontend pages | Tests passed |
 |:---:|:---:|:---:|:---:|
 | **8** | **16** | **10** | **57** |
 
 <details>
-<summary><strong>Architecture, performance profiling and engineering decisions</strong></summary>
+<summary><strong>View AutoML Intelligence system architecture</strong></summary>
 
-#### Modular execution
+<p align="center">
+  <a href="assets/AutoML-system.svg">
+    <img src="assets/AutoML-system.svg" width="640" alt="AutoML Intelligence architecture showing independently callable machine learning stages, optional workflow orchestration, local FAISS retrieval, Ollama inference and report generation.">
+  </a>
+</p>
 
-Data preparation, exploratory analysis, feature engineering, training, evaluation, forecasting, AI-assisted analysis and orchestration operate through distinct workflow modules.
-
-#### Retrieval and generation
-
-SentenceTransformer embeddings and FAISS similarity search retrieve relevant documents for local language model inference.
-
-#### Performance investigation
-
-The application was benchmarked at individual processing stages using synthetic control data and a public Telco Customer Churn dataset.
-
-| Processing Stage | Median Execution Time |
-|:---|---:|
-| Preprocessing | 231 ms |
-| Logistic regression training | 818 ms |
-| Exploratory analysis | 94,229 ms |
-
-Visualisation generation, including pairplots, categorical countplots and figure serialisation, accounted for the largest measured processing cost.
-
-The benchmark identified report generation as the primary candidate for performance optimisation.
-
-#### Verification
-
-- 57 passing automated tests
-- 20 FastAPI integration tests
-- Backend and frontend Docker smoke tests
-- 15 screenshots and generated ML artefacts
-
-Latency measurements were obtained using local in-process execution.
+[Open the full-size diagram](https://raw.githubusercontent.com/IjazKakkodDS/IjazKakkodDS/main/assets/AutoML-system.svg)
 
 </details>
 
-`Python` `FastAPI` `FAISS` `Ollama` `Sentence Transformers` `Next.js` `Docker`
+<details>
+<summary><strong>Workflow execution, retrieval and performance analysis</strong></summary>
+
+#### Independent workflow execution
+
+The backend exposes individual operations for preprocessing, exploratory analysis, feature engineering, model training, evaluation, forecasting and AI-assisted analysis.
+
+A separate orchestration module coordinates multiple stages through a single API request. Individual endpoints remain available for targeted experimentation and debugging.
+
+#### Retrieval-augmented generation
+
+The retrieval layer uses `all-MiniLM-L6-v2` to encode documents and queries into 384-dimensional vectors. A local FAISS index performs nearest-neighbour search over document embeddings.
+
+Retrieved passages provide context for local language model inference through Ollama.
+
+The retrieval and generation services operate without a managed vector database or external language model API.
+
+#### Dependency isolation
+
+The machine learning workflow and the generative AI layer have separate runtime dependencies. When Ollama is unavailable, language-model-dependent requests return an error while the core analytical stages remain operational.
+
+#### Experiment outputs
+
+The platform writes intermediate datasets, trained model files, feature attribution plots, evaluation results and forecasts to local storage.
+
+The report assembler combines analytical outputs into downloadable HTML and PDF reports.
+
+#### Performance profiling
+
+| Processing stage | Median execution time |
+|:---|---:|
+| Data preprocessing | 231 ms |
+| Logistic regression training | 818 ms |
+| Exploratory analysis | 94,229 ms |
+
+Measurements were collected through local, in-process execution using the Telco Customer Churn dataset.
+
+Pairplots, categorical countplots and figure serialisation contributed substantially to exploratory analysis latency. The profiling results identified visualisation generation as the primary optimisation target.
+
+#### Testing and verification
+
+| Verification area | Recorded evidence |
+|:---|:---|
+| Automated test suite | 57 passed, 3 skipped, 0 failed |
+| FastAPI integration tests | 20 |
+| Docker smoke tests | Backend and frontend |
+| Visual evidence | 15 screenshots and generated ML artefacts |
+
+</details>
+
+`Python` `FastAPI` `scikit-learn` `FAISS` `Ollama` `Sentence Transformers` `Next.js` `Docker` `pytest`
 
 ---
 
