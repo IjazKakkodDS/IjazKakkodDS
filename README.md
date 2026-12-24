@@ -259,48 +259,61 @@ Pairplots, categorical countplots and figure serialisation contributed substanti
 
 ### 04. Insurance Decision Intelligence Platform
 
-**Predictive Systems · Explainable AI · Model Lifecycle Management**
+**Predictive systems · Explainable AI · Model lifecycle management**
 
-[Repository](https://github.com/IjazKakkodDS/insurance-claim-severity-xai-system) · [Interactive Demo](https://insurance-claim-severity-xai-system.vercel.app/) · [Architecture](https://github.com/IjazKakkodDS/insurance-claim-severity-xai-system/blob/main/docs/architecture/01_system_at_a_glance.svg) · [Engineering Case Study](https://github.com/IjazKakkodDS/insurance-claim-severity-xai-system/blob/main/docs/PORTFOLIO_CASE_STUDY.md)
+[Repository](https://github.com/IjazKakkodDS/insurance-claim-severity-xai-system) · [Interactive demo](https://insurance-claim-severity-xai-system.vercel.app/) · [Engineering case study](https://github.com/IjazKakkodDS/insurance-claim-severity-xai-system/blob/main/docs/PORTFOLIO_CASE_STUDY.md)
 
-#### Problem
+An insurance analyst reviewing a claim needs to understand the estimated loss, the factors driving that estimate and how sensitive the assessment is to changes in the available information. The engineering team also needs to establish which model produced the estimate and whether its behaviour has changed since deployment.
 
-Insurance claim assessment requires reliable loss estimates, transparent explanations and the ability to investigate changes in model behaviour. Maintaining these capabilities introduces additional challenges around inference latency, reproducibility and model version control.
+I built a claim severity assessment platform that connects individual predictions to feature-level explanations, model version history and distribution monitoring. The system estimates the magnitude of a loss given a claim, assigns a risk band and presents the evidence supporting the assessment.
 
-#### Implementation
+**Investigating individual predictions.** Analysts can inspect the features contributing to a severity estimate, modify selected inputs and compare the resulting predictions and feature contributions. This allows them to examine how the model responds to alternative claim scenarios without retraining it.
 
-I designed a decision-support platform that separates prediction and explanation requests from monitoring, reporting and model lifecycle operations.
+**Controlling model deployment.** A versioned production pointer determines which model the inference service loads at startup. Promotion and rollback events are recorded in a separate history log, allowing operators to identify the active model and trace previous deployment decisions.
 
-The application supports individual claim assessment, feature attribution and interactive scenario analysis. A custom production model pointer connects registered model versions to the serving layer, with promotion history and rollback traceability.
+**Separating inference from monitoring.** Prediction and explanation requests operate independently of distribution analysis and report generation. Monitoring services compare recorded predictions against baseline statistics and surface changes that warrant investigation.
 
-Prediction and explanation latency are recorded independently to support runtime performance analysis.
+#### Engineering evidence
 
-| Training Records | Predictive Features | Candidate Models |
+| Dataset observations | Predictive features | Candidate models evaluated |
 |:---:|:---:|:---:|
 | **188,318** | **132** | **5** |
 
+The modelling workflow uses the Allstate Claims Severity dataset. Prediction and explanation latency are recorded separately for runtime analysis.
+
 <details>
-<summary><strong>Architecture, model selection and lifecycle management</strong></summary>
+<summary><strong>View Insurance Intelligence system architecture</strong></summary>
 
-#### Runtime architecture
+<p align="center">
+  <a href="assets/Insurance-system.svg">
+    <img src="assets/Insurance-system.svg" width="640" alt="Insurance claim severity architecture showing model training, experiment tracking, version-controlled deployment, prediction, SHAP explanations, drift monitoring and rollback history.">
+  </a>
+</p>
 
-Prediction and explanation requests operate separately from monitoring and governance workloads.
+[Open the full-size diagram](https://raw.githubusercontent.com/IjazKakkodDS/IjazKakkodDS/main/assets/Insurance-system.svg)
 
-This allows computationally intensive distribution analysis and report generation to remain outside the primary prediction workflow.
+</details>
 
-#### Model lifecycle
+<details>
+<summary><strong>Inference, explainability and model lifecycle controls</strong></summary>
 
-MLflow tracks experiment history, parameters, evaluation metrics and registered models. DVC supports dataset versioning and reproducible training.
+#### Prediction and explanation services
 
-A custom version history and production pointer provide traceability between registered models and the model selected for inference.
+Incoming claim data is validated against the API schema and transformed through the persisted feature engineering pipeline.
 
-#### Explainability
+The selected model estimates claim severity. A separate explanation service computes feature contributions using SHAP, allowing analysts to inspect positive and negative contributions to individual predictions.
 
-SHAP supports individual prediction explanations, global feature importance and attribution comparisons across alternative scenarios.
+Prediction and explanation timings are logged independently to measure the computational cost of producing explanations.
 
-#### Comparative model evaluation
+#### Scenario analysis
 
-Five candidate algorithms were assessed using consistent cross-validation conditions.
+Analysts can modify individual claim characteristics and compare the resulting severity estimates, risk bands and feature attributions.
+
+These comparisons describe the model's sensitivity to input changes. They do not establish causal relationships between claim characteristics and actual losses.
+
+#### Model development and evaluation
+
+Five candidate models were assessed under consistent cross-validation conditions using the Allstate Claims Severity dataset.
 
 - Linear Regression
 - Ridge Regression
@@ -308,17 +321,47 @@ Five candidate algorithms were assessed using consistent cross-validation condit
 - Gradient Boosting
 - XGBoost
 
-XGBoost was selected following comparative evaluation.
+XGBoost achieved the lowest recorded mean absolute error and the highest coefficient of determination among the evaluated candidates.
 
-| Evaluation Metric | Result |
+| Evaluation metric | Recorded result |
 |:---|---:|
-| Mean Absolute Error | 1,190.07 |
-| Root Mean Squared Error | 1,864.94 |
-| Coefficient of Determination | 0.5738 |
+| Mean absolute error | 1,190.07 |
+| Root mean squared error | 1,864.94 |
+| Coefficient of determination | 0.5738 |
+
+#### Experiment tracking and deployment
+
+DVC manages dataset and pipeline versioning. MLflow records experiment parameters, evaluation metrics, model artefacts and registration history.
+
+Three file-based records connect model development to the serving environment.
+
+| Lifecycle artefact | Responsibility |
+|:---|:---|
+| `registry_metadata.json` | Registered model attributes and registration state |
+| `production_model_pointer.json` | Model version selected for inference |
+| `model_version_history.json` | Chronological promotion and rollback history |
+
+The inference service resolves the selected model through the production pointer at startup. Runtime prediction requests do not require a live MLflow connection.
+
+#### Monitoring and operational review
+
+Prediction logs and baseline statistics support distribution analysis and drift assessment.
+
+Evidently generates structured monitoring reports. A separate stability assessment translates observed changes into escalation guidance for operators.
+
+| Monitoring capability | Engineering purpose |
+|:---|:---|
+| Distribution comparison | Identify changes relative to reference behaviour |
+| Drift detection | Surface shifts requiring investigation |
+| Stability assessment | Consolidate monitoring signals |
+| Version history | Trace model changes and rollback events |
+| Latency instrumentation | Measure prediction and explanation costs separately |
 
 #### Engineering trade-offs
 
-Computing explanations at request time introduces additional latency but supports interactive investigation of individual predictions. Prediction and explanation timings are therefore recorded independently.
+Computing explanations at request time introduces additional latency but enables interactive investigation of individual claims.
+
+Maintaining a file-based production pointer removes the serving layer's dependency on a live model registry. It also requires explicit coordination between model registration, promotion and the version loaded by the inference service.
 
 </details>
 
