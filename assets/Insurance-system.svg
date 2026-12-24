@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1080" viewBox="0 0 1200 1080" role="img" aria-labelledby="title desc">
+<title id="title">Insurance Claim Severity | Local architecture</title>
+<desc id="desc">The production pointer selects the model at startup. FastAPI serves severity estimates and SHAP explanations. Monitoring compares logged predictions with baseline statistics. Version history records promotions and rollbacks.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d3b9f2"/></marker></defs>
+<rect x="0" y="0" width="1200" height="1080" fill="#1e1e2e" stroke="none" stroke-width="1.6"/>
+<rect x="21" y="20" width="1158" height="1038" fill="#414258" stroke="#b0a5cb" stroke-width="1.6"/>
+<text x="205" y="60" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">INSURANCE CLAIM SEVERITY</text>
+<text x="981" y="60" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">SYSTEM ARCHITECTURE</text>
+<g transform="translate(98,126) scale(.55) translate(-472.5,-57)"><g xmlns="http://www.w3.org/2000/svg" class="shape"><path d="M 540 102 H 405 V 101 C 405 86 420 72 443 65 C 430 60 423 51 423 41 C 423 25 445 12 472 12 C 499 12 522 25 522 41 C 522 51 514 59 501 65 C 524 72 539 85 539 101 V 102 H 540 Z" stroke="#CBA6f7" fill="#6C7086" class=" stroke-B1 fill-B3" style="stroke-width:2;"/></g></g>
+<text x="98" y="179" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">ANALYST</text>
+<path d="M140 126H312" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="226" y="110" font-family="Arial,sans-serif" font-size="20" fill="#f5f3ff" text-anchor="middle">Claim details</text>
+<rect x="313" y="99" width="282" height="54" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="454.0" y="134" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">Next.js interface</text>
+<path d="M595 126H737" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="738" y="99" width="300" height="54" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="888.0" y="134" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">FastAPI</text>
+<rect x="47" y="208" width="410" height="817" fill="#323348" stroke="#85839c" stroke-width="1.6"/>
+<text x="252.0" y="242" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">TRAINING AND GOVERNANCE</text>
+<rect x="485" y="208" width="668" height="497" fill="#323348" stroke="#85839c" stroke-width="1.6"/>
+<text x="819.0" y="242" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">CLAIM ASSESSMENT</text>
+<rect x="72" y="278" width="360" height="82" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="252.0" y="313" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">DVC pipeline</text>
+<text x="252.0" y="342" font-family="Arial,sans-serif" font-size="20" fill="#d6d3ea" text-anchor="middle">Validate data and build features</text>
+<path d="M252 360V400" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="72" y="401" width="360" height="82" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="252.0" y="436" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">Compare five models</text>
+<text x="252.0" y="465" font-family="Arial,sans-serif" font-size="20" fill="#d6d3ea" text-anchor="middle">Cross-validation and holdout</text>
+<path d="M252 483V523" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M72 538a180.0 14 0 1 1 360 0v59a180.0 14 0 0 1 -360 0Z M72 538a180.0 14 0 0 0 360 0" stroke="#bda7de" stroke-width="1.7" fill="#29293e"/>
+<text x="252.0" y="581.5" font-family="Arial,sans-serif" font-size="22" fill="#f5f3ff" text-anchor="middle">MLflow tracking and registry</text>
+<path d="M252 611V653" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="72" y="654" width="360" height="82" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="252.0" y="689" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">Production pointer</text>
+<text x="252.0" y="718" font-family="Arial,sans-serif" font-size="20" fill="#d6d3ea" text-anchor="middle">Active model version</text>
+<path d="M252 736V782" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M72 797a180.0 14 0 1 1 360 0v62a180.0 14 0 0 1 -360 0Z M72 797a180.0 14 0 0 0 360 0" stroke="#bda7de" stroke-width="1.7" fill="#29293e"/>
+<text x="252.0" y="842.0" font-family="Arial,sans-serif" font-size="22" fill="#f5f3ff" text-anchor="middle">Promotion and rollback history</text>
+<path d="M252 873V913" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="72" y="914" width="360" height="82" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="252.0" y="949" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">Governance view</text>
+<text x="252.0" y="978" font-family="Arial,sans-serif" font-size="20" fill="#d6d3ea" text-anchor="middle">Model identity and change log</text>
+<path d="M888 153V182H1059V277" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="512" y="278" width="614" height="82" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="819.0" y="313" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">Validate claim and transform features</text>
+<text x="819.0" y="342" font-family="Arial,sans-serif" font-size="20" fill="#d6d3ea" text-anchor="middle">Pydantic and saved feature pipeline</text>
+<path d="M819 360V400" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="618" y="401" width="402" height="82" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="819.0" y="436" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">Selected model</text>
+<text x="819.0" y="465" font-family="Arial,sans-serif" font-size="20" fill="#d6d3ea" text-anchor="middle">Estimate claim severity</text>
+<path d="M432 695H471V445H617" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="544" y="431" font-family="Arial,sans-serif" font-size="20" fill="#f5f3ff" text-anchor="middle">At startup</text>
+<path d="M819 483V509H658V538" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M819 509H980V538" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="512" y="539" width="292" height="82" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="658.0" y="574" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">Risk assessment</text>
+<text x="658.0" y="603" font-family="Arial,sans-serif" font-size="20" fill="#d6d3ea" text-anchor="middle">Risk band and guidance</text>
+<rect x="834" y="539" width="292" height="82" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="980.0" y="574" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">SHAP explanation</text>
+<text x="980.0" y="603" font-family="Arial,sans-serif" font-size="20" fill="#d6d3ea" text-anchor="middle">Ranked feature effects</text>
+<text x="819" y="672" font-family="Arial,sans-serif" font-size="21" fill="#f5f3ff" text-anchor="middle">Scenario analysis compares estimates and feature effects.</text>
+<rect x="485" y="736" width="668" height="289" fill="#323348" stroke="#85839c" stroke-width="1.6"/>
+<text x="819.0" y="770" font-family="DejaVu Sans Mono,monospace" font-size="19" fill="#e1daf9" text-anchor="middle">MONITORING</text>
+<path d="M1020 444H1139V786H668V817" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M512 832a156.0 14 0 1 1 312 0v51a156.0 14 0 0 1 -312 0Z M512 832a156.0 14 0 0 0 312 0" stroke="#bda7de" stroke-width="1.7" fill="#29293e"/>
+<text x="668.0" y="871.5" font-family="Arial,sans-serif" font-size="22" fill="#f5f3ff" text-anchor="middle">Prediction logs</text>
+<path d="M848 832a139.5 14 0 1 1 279 0v51a139.5 14 0 0 1 -279 0Z M848 832a139.5 14 0 0 0 279 0" stroke="#bda7de" stroke-width="1.7" fill="#29293e"/>
+<text x="987.5" y="871.5" font-family="Arial,sans-serif" font-size="22" fill="#f5f3ff" text-anchor="middle">Baseline statistics</text>
+<path d="M668 897V915H819V934" fill="none" stroke="#d3b9f2" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M987 897V915H819" fill="none" stroke="#d3b9f2" stroke-width="2.2" />
+<rect x="512" y="935" width="615" height="82" fill="#29293e" stroke="#a99aca" stroke-width="1.6"/>
+<text x="819.5" y="970" font-family="Arial,sans-serif" font-size="24" fill="#f5f3ff" text-anchor="middle">Distribution and drift checks</text>
+<text x="819.5" y="999" font-family="Arial,sans-serif" font-size="20" fill="#d6d3ea" text-anchor="middle">Evidently report, stability score and escalation guidance</text>
+</svg>
